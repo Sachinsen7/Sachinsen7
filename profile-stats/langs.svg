@@ -9,18 +9,18 @@
   
     <rect x="14" y="46" width="368" height="8" fill="#EDEAE2" stroke="#12100E" stroke-width="1.5" />
     <clipPath id="bar"><rect x="15" y="47" width="366" height="6" /></clipPath>
-    <g clip-path="url(#bar)"><rect x="14" y="46" width="162.0336689829649" height="8" fill="#12100E" opacity="1" /><rect x="176.0336689829649" y="46" width="81.9577424172346" height="8" fill="#12100E" opacity="0.75" /><rect x="257.9914114001995" y="46" width="81.62117518235972" height="8" fill="#12100E" opacity="0.55" /><rect x="339.61258658255923" y="46" width="29.44780666804121" height="8" fill="#12100E" opacity="0.4" /><rect x="369.06039325060044" y="46" width="10.853524321131438" height="8" fill="#12100E" opacity="0.28" /><rect x="379.9139175717319" y="46" width="2.086082428268126" height="8" fill="#12100E" opacity="0.18" /></g>
+    <g clip-path="url(#bar)"><rect x="14" y="46" width="162.39291076931622" height="8" fill="#12100E" opacity="1" /><rect x="176.39291076931622" y="46" width="81.68861434213645" height="8" fill="#12100E" opacity="0.75" /><rect x="258.08152511145266" y="46" width="81.44695009819637" height="8" fill="#12100E" opacity="0.55" /><rect x="339.52847520964906" y="46" width="29.362636782804227" height="8" fill="#12100E" opacity="0.4" /><rect x="368.89111199245326" y="46" width="11.029655735613561" height="8" fill="#12100E" opacity="0.28" /><rect x="379.92076772806683" y="46" width="2.079232271933197" height="8" fill="#12100E" opacity="0.18" /></g>
     
     <rect x="14" y="65" width="7" height="7" fill="#12100E" opacity="1" />
-    <text x="25" y="72" font-size="10" font-weight="600" fill="#12100E" opacity="0.8">TypeScript 44.0%</text>
+    <text x="25" y="72" font-size="10" font-weight="600" fill="#12100E" opacity="0.8">TypeScript 44.1%</text>
     <rect x="198" y="65" width="7" height="7" fill="#12100E" opacity="0.75" />
-    <text x="209" y="72" font-size="10" font-weight="600" fill="#12100E" opacity="0.8">Python 22.3%</text>
+    <text x="209" y="72" font-size="10" font-weight="600" fill="#12100E" opacity="0.8">Python 22.2%</text>
     <rect x="14" y="83" width="7" height="7" fill="#12100E" opacity="0.55" />
-    <text x="25" y="90" font-size="10" font-weight="600" fill="#12100E" opacity="0.8">JavaScript 22.2%</text>
+    <text x="25" y="90" font-size="10" font-weight="600" fill="#12100E" opacity="0.8">JavaScript 22.1%</text>
     <rect x="198" y="83" width="7" height="7" fill="#12100E" opacity="0.4" />
     <text x="209" y="90" font-size="10" font-weight="600" fill="#12100E" opacity="0.8">HTML 8.0%</text>
     <rect x="14" y="101" width="7" height="7" fill="#12100E" opacity="0.28" />
-    <text x="25" y="108" font-size="10" font-weight="600" fill="#12100E" opacity="0.8">CSS 2.9%</text>
+    <text x="25" y="108" font-size="10" font-weight="600" fill="#12100E" opacity="0.8">CSS 3.0%</text>
     <rect x="198" y="101" width="7" height="7" fill="#12100E" opacity="0.18" />
     <text x="209" y="108" font-size="10" font-weight="600" fill="#12100E" opacity="0.8">Java 0.6%</text>
   
